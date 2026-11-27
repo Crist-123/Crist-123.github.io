@@ -27,8 +27,6 @@ h1 { font: 500 2.25rem/1.2 var(--display); font-variant: small-caps; letter-spac
 .email { font-size: 1rem; overflow-wrap: anywhere; }
 .profile-links { display: flex; justify-content: center; align-items: center; gap: 13px; font-size: 0.94rem; margin-top: 10px; }
 .profile-links span { color: #aaa; }
-.scholar-link { display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; }
-.scholar-link svg { width: 100%; height: 100%; }
 .bio p + p { margin-top: 15px; }
 .news { margin-top: 25px; }
 .news h2 { font: 500 1.65rem/1.2 var(--display); margin-bottom: 12px; }
