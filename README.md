@@ -35,6 +35,12 @@ The intended user-site repository is `Crist-123/Crist-123.github.io`. Place the 
 
 After Pages is enabled, updates pushed to `main` are deployed automatically. The homepage address is https://crist-123.github.io/.
 
+## IGGLoop project page
+
+The `/IGGLoop/` route is deployed with this homepage so that the personal homepage's project link is available through its existing GitHub Pages deployment.
+
+The project page is copied from `Crist-123/IGGLoop`, commit `6d94faaa949ece408274f4aa6ad5ff9dfd599e92`. Its original content, relative asset links, and videos are preserved. Only files needed by the webpage are included. After changing the project repository, refresh this published copy and push this repository's `main` branch.
+
 ## Sources checked
 
 - Visual reference: https://rolpotamias.github.io/
