@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guanfeng Tang</title>
+  <meta name="description" content="Guanfeng Tang — Research Assistant at Tsinghua AIR. Research in 3D vision, scene understanding, and feed-forward 4D scene reconstruction.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Guanfeng Tang">
+  <meta property="og:description" content="3D vision, scene understanding, and feed-forward 4D scene reconstruction.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="https://github.com/Crist-123">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about" id="about" aria-labelledby="name">
+        <div class="profile">
+          <img class="portrait" src="assets/portrait.png" width="1256" height="1256" alt="Guanfeng Tang outdoors" fetchpriority="high">
+          <h1 id="name">Guanfeng Tang</h1>
+          <a class="email" href="mailto:guanfeng.T@outlook.mail">guanfeng.T@outlook.mail</a>
+          <div class="profile-links">
+            <a href="https://github.com/Crist-123">GitHub</a>
+            <span aria-hidden="true">/</span>
+            <a href="https://openreview.net/profile?id=~Guanfeng_Tang1">OpenReview</a>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="bio">
+            <p>I’m currently a Research Assistant at the Institute for AI Industry Research (AIR), Tsinghua University, working with Professor <a href="https://sites.google.com/view/fromandto/home">Hao Zhao</a>. My research interests lie in 3D vision, with a particular focus on scene understanding and feed-forward 4D scene reconstruction. Previously, I was a Research Intern at the College of Electronic and Information Engineering, Tongji University, working with Professor <a href="https://www.ruirangerfan.com/">Rui Fan</a>. I received my bachelor’s degree in Artificial Intelligence from Tongji University.</p>
+          </div>
+
+          <section class="news" id="news" aria-labelledby="news-heading">
+            <h2 id="news-heading">News</h2>
+            <ul>
+              <li><time datetime="2026-11">Nov 2026</time><span><a href="#biavis">BiAVIS</a> was accepted for publication in <em>Pattern Recognition (PR)</em> !</span></li>
+              <li><time datetime="2026-10">Oct 2026</time><span><a href="#insfish">INSFish</a> was accepted for publication in <em>IEEE Transactions on Industrial Informatics (TII)</em> !</span></li>
+              <li><time datetime="2026-01">Jan 2026</time><span><a href="#ticoss">TiCoSS</a> was invited for a poster presentation at <a href="https://2026.ieee-icra.org/">ICRA 2026</a>. See you in Vienna, Austria !</span></li>
+              <li><time datetime="2025-06">Jun 2025</time><span><a href="#ticoss">TiCoSS</a> was accepted for publication in <em>IEEE Transactions on Automation Science and Engineering (TASE)</em> !</span></li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <section class="publications" id="publications" aria-labelledby="publications-heading">
+        <div class="section-heading">
+          <h2 id="publications-heading">Selected Publications</h2>
+          <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause animations</button>
+        </div>
+        <p class="contribution-note"><sup>*</sup> Equal contribution.</p>
+
+        <article class="publication" id="iggloop" aria-labelledby="iggloop-title">
+          <figure class="publication-media">
+            <video autoplay loop muted playsinline preload="metadata" poster="assets/iggloop-poster.jpg" width="960" height="540" aria-label="IGGLoop scene reconstruction demonstration, five-second loop">
+              <source src="assets/iggloop.mp4" type="video/mp4">
+              <a href="assets/iggloop.mp4">Watch the IGGLoop demonstration</a>.
+            </video>
+          </figure>
+          <div class="publication-content">
+            <h3 id="iggloop-title">IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction</h3>
+            <p class="authors"><a class="self" href="https://openreview.net/profile?id=~Guanfeng_Tang1">Guanfeng Tang</a>, <a href="https://openreview.net/profile?id=~Renkai_Luo1">Renkai Luo</a>, <a href="https://openreview.net/profile?id=~Cheng_Dai2">Cheng Dai</a>, <a href="https://openreview.net/profile?id=~Siming_Li1">Siming Li</a>, <a href="https://openreview.net/profile?id=~Hao_Zhao1">Hao Zhao</a></p>
+            <p class="venue">arXiv 2026</p>
+            <div class="paper-links"><a href="assets/iggloop.mp4" target="_blank" rel="noopener" aria-label="Open IGGLoop demo video">demo</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="hierahmr" aria-labelledby="hierahmr-title">
+          <figure class="publication-media">
+            <video autoplay loop muted playsinline preload="metadata" poster="assets/hierahmr-poster.jpg" width="960" height="540" aria-label="HieraHMR multi-person human mesh recovery demonstration, five-second loop">
+              <source src="assets/hierahmr.mp4" type="video/mp4">
+              <a href="assets/hierahmr.mp4">Watch the HieraHMR demonstration</a>.
+            </video>
+          </figure>
+          <div class="publication-content">
+            <h3 id="hierahmr-title"><a href="https://openreview.net/forum?id=aFiarimd7g">HieraHMR: Structure Before Detail in End-to-End Multi-Person Human Mesh Recovery</a></h3>
+            <p class="authors"><a href="https://openreview.net/profile?id=~Renkai_Luo1">Renkai Luo</a>, <a class="self" href="https://openreview.net/profile?id=~Guanfeng_Tang1">Guanfeng Tang</a>, <a href="https://openreview.net/profile?id=~Junhao_Chen2">Junhao Chen</a>, <a href="https://openreview.net/profile?id=~Siming_Li1">Siming Li</a>, <a href="https://openreview.net/profile?id=~Saining_Zhang3">Saining Zhang</a>, <a href="https://openreview.net/profile?id=~Chaojian_Li1">Chaojian Li</a>, <a href="https://openreview.net/profile?id=~Hao_Zhao1">Hao Zhao</a></p>
+            <p class="venue">arXiv 2026</p>
+            <div class="paper-links"><a href="https://openreview.net/forum?id=aFiarimd7g" aria-label="HieraHMR on OpenReview">paper</a><a href="assets/hierahmr.mp4" target="_blank" rel="noopener" aria-label="Open HieraHMR demo video">demo</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="ovok" aria-labelledby="ovok-title">
+          <figure class="publication-media">
+            <a class="figure-link" href="assets/ovok.png" target="_blank" rel="noopener" aria-label="View OVOK figure at full size"><img src="assets/ovok.png" width="2161" height="746" alt="OVOK recursive self-improving agentic framework for video-based articulated robot state estimation" loading="lazy"></a>
+          </figure>
+          <div class="publication-content">
+            <h3 id="ovok-title"><a href="https://arxiv.org/abs/2611.32185v1">OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation</a></h3>
+            <p class="authors"><a href="https://openreview.net/profile?id=~Cheng_Dai2">Cheng Dai</a>, <a href="https://openreview.net/profile?id=~Renkai_Luo1">Renkai Luo</a>, <a class="self" href="https://openreview.net/profile?id=~Guanfeng_Tang1">Guanfeng Tang</a>, <a href="https://openreview.net/profile?id=~Siming_Li1">Siming Li</a>, <a href="https://openreview.net/profile?id=~Hao_Zhao1">Hao Zhao</a></p>
+            <p class="venue">arXiv 2026</p>
+            <div class="paper-links"><a href="https://arxiv.org/pdf/2611.32185v1" aria-label="OVOK paper PDF">pdf</a><a href="https://arxiv.org/abs/2611.32185v1" aria-label="OVOK on arXiv">arXiv</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="twins" aria-labelledby="twins-title">
+          <figure class="publication-media">
+            <a class="figure-link" href="assets/twins.svg" target="_blank" rel="noopener" aria-label="View both TwInS diagrams at full size"><img src="assets/twins.svg" width="2906" height="1585" alt="TwInS comparison of joint-learning architectures above its two-stream interactive framework" loading="lazy"></a>
+          </figure>
+          <div class="publication-content">
+            <h3 id="twins-title"><a href="https://arxiv.org/abs/2602.13588">TwInS: Two-Stream Interactive Joint Learning of Scene Parsing and Geometric Vision Tasks</a></h3>
+            <p class="authors"><a class="self" href="https://arxiv.org/search/cs?searchtype=author&amp;query=Tang,+G">Guanfeng Tang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhao,+H">Hongbo Zhao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Long,+Z">Ziwei Long</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+J">Jiayao Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xiao,+B">Bohong Xiao</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ye,+W">Wei Ye</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+H">Hanli Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Fan,+R">Rui Fan</a></p>
+            <p class="venue">arXiv 2026</p>
+            <div class="paper-links"><a href="https://arxiv.org/pdf/2602.13588" aria-label="TwInS paper PDF">pdf</a><a href="https://arxiv.org/abs/2602.13588" aria-label="TwInS on arXiv">arXiv</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="insfish" aria-labelledby="insfish-title">
+          <figure class="publication-media">
+            <a class="figure-link" href="assets/insfish.png" target="_blank" rel="noopener" aria-label="View INSFish figure at full size"><img src="assets/insfish.png" width="2486" height="997" alt="Uncertainty-aware distillation for in-cabin depth estimation from near-infrared fisheye stereo cameras" loading="lazy"></a>
+          </figure>
+          <div class="publication-content">
+            <h3 id="insfish-title">Efficient and Robust In-Cabin Depth Estimation From Near-Infrared Fisheye Stereo Cameras via Uncertainty-Aware Distillation</h3>
+            <p class="authors">Hongbo Zhao<sup aria-label="equal contribution">*</sup>, <span class="self">Guanfeng Tang</span><sup aria-label="equal contribution">*</sup>, Zhiwei Huang, Zhongxing Yang, Jindong Zhang, Yuchen Gong, Bohong Xiao, Jianhao Jiao, Dimitrios Kanoulas, Pan Li, Wei Ye, and Rui Fan</p>
+            <p class="venue">IEEE Transactions on Industrial Informatics (TII) 2026</p>
+          </div>
+        </article>
+
+        <article class="publication" id="biavis" aria-labelledby="biavis-title">
+          <figure class="publication-media">
+            <a class="figure-link" href="assets/biavis.png" target="_blank" rel="noopener" aria-label="View BiAVIS figure at full size"><img src="assets/biavis.png" width="1873" height="822" alt="BiAVIS binaural audio-visual instance segmentation framework" loading="lazy"></a>
+          </figure>
+          <div class="publication-content">
+            <h3 id="biavis-title"><a href="https://arxiv.org/abs/2609.32180">Binaural Audio-Visual Instance Segmentation</a></h3>
+            <p class="authors">Saijun Wang<sup aria-label="equal contribution">*</sup>, <span class="self">Guanfeng Tang</span><sup aria-label="equal contribution">*</sup>, Hongbo Zhao, Zhicheng Lei, Yutong Zhang, Wei Ye, and Rui Fan</p>
+            <p class="venue">Pattern Recognition (PR) 2026</p>
+            <div class="paper-links"><a href="https://arxiv.org/pdf/2609.32180" aria-label="BiAVIS paper PDF">pdf</a><a href="https://arxiv.org/abs/2609.32180" aria-label="BiAVIS on arXiv">arXiv</a></div>
+          </div>
+        </article>
+
+        <article class="publication" id="ticoss" aria-labelledby="ticoss-title">
+          <figure class="publication-media">
+            <a class="figure-link" href="assets/ticoss.png" target="_blank" rel="noopener" aria-label="View TiCoSS figure at full size"><img src="assets/ticoss.png" width="1860" height="777" alt="TiCoSS joint framework for semantic segmentation and stereo matching" loading="lazy"></a>
+          </figure>
+          <div class="publication-content">
+            <h3 id="ticoss-title"><a href="https://doi.org/10.1109/TASE.2025.3586286">TiCoSS: Tightening the Coupling between Semantic Segmentation and Stereo Matching within a Joint Learning Framework</a></h3>
+            <p class="authors"><span class="self">Guanfeng Tang</span>, Zhiyuan Wu, Jiahang Li, Ping Zhong, Wei Ye, Xieyuanli Chen, Huimin Lu, and Rui Fan</p>
+            <p class="venue">IEEE Transactions on Automation Science and Engineering (TASE) 2025</p>
+            <div class="paper-links"><a href="https://miasgroup.tongji.edu.cn/_upload/tpl/06/23/1571/template1571/pdf/tase2025_tang.pdf" aria-label="TiCoSS paper PDF">pdf</a><a href="https://github.com/Crist-123/TiCoSS" aria-label="TiCoSS code on GitHub">code</a><a href="https://arxiv.org/abs/2407.18038" aria-label="TiCoSS on arXiv">arXiv</a></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer><span>© 2026 Guanfeng Tang</span><a href="#about">Back to top</a></footer>
+  </div>
+</body>
+</html>
