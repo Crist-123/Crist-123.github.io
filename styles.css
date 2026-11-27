@@ -35,7 +35,7 @@ h1 { font: 500 2.25rem/1.2 var(--display); font-variant: small-caps; letter-spac
 .news li + li { margin-top: 9px; }
 .news time { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .news em { font-style: normal; }
-.life-moments { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin: 4px 0 40px; }
+.life-moments { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; width: 75%; margin: 4px auto 40px; }
 .life-moment { min-width: 0; }
 .moment-photo { display: block; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 4px; }
 .moment-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
@@ -46,7 +46,7 @@ h1 { font: 500 2.25rem/1.2 var(--display); font-variant: small-caps; letter-spac
 .motion-toggle { background: none; border: 0; padding: 6px 0; color: var(--muted); font-size: 0.875rem; white-space: nowrap; }
 .motion-toggle:hover { color: var(--accent); }
 .contribution-note { color: var(--muted); font-size: 0.875rem; margin-top: 10px; }
-.publication { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 29px; align-items: center; padding: 28px 0; }
+.publication { display: grid; grid-template-columns: 375px minmax(0, 1fr); gap: 29px; align-items: center; padding: 28px 0; }
 .publication + .publication { border-top: 1px solid var(--line); }
 .publication-media { min-width: 0; }
 .publication-media img, .publication-media video { width: 100%; border-radius: 3px; }
@@ -73,7 +73,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; color: var(--
   .about { grid-template-columns: 240px minmax(0, 1fr); gap: 30px; }
   .portrait { width: 225px; }
   h1 { font-size: 2rem; }
-  .publication { grid-template-columns: 250px minmax(0, 1fr); gap: 24px; }
+  .publication { grid-template-columns: 312.5px minmax(0, 1fr); gap: 24px; }
 }
 @media (max-width: 680px) {
   .page { width: calc(100% - 36px); }
@@ -89,7 +89,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; color: var(--
   .section-heading { flex-wrap: wrap; gap: 2px 16px; }
   .section-heading h2 { font-size: 1.85rem; }
   .publication { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 26px 0; }
-  .publication-media { width: 100%; max-width: 480px; margin-inline: auto; }
+  .publication-media { width: 100%; max-width: 600px; margin-inline: auto; }
   .publication h3 { font-size: 1.4rem; }
   footer { font-size: 0.875rem; }
 }
